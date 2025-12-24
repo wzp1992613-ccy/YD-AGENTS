@@ -1,0 +1,35 @@
+# Node modules
+/node_modules
+/material-dissect-pages/node_modules
+/material-dissect-worker/node_modules
+
+# Build artifacts
+/material-dissect-pages/dist
+/material-dissect-pages/build
+/material-dissect-pages/.vite
+/material-dissect-worker/dist
+
+# Local configs and env
+.env
+.env.*
+*.log
+
+# Tooling caches
+.turbo
+.next
+/out
+/.cache
+
+# Editor directories
+.vscode/
+.idea/
+
+# macOS artifacts
+.DS_Store
+
+# Wrangler/dev-tools state
+/material-dissect-worker/.wrangler
+
+# Misc
+npm-debug.log*
+pnpm-lock.yaml
